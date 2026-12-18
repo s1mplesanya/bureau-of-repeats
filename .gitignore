@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+.vercel/
+supabase/.temp/
+*.dump
+research/.eval-cache.json
+.claudehub/
+.DS_Store

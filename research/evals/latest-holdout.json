@@ -1,0 +1,3906 @@
+{
+  "created_at": "2026-12-13T18:09:51.327Z",
+  "split": "holdout",
+  "split_total": 100,
+  "evaluated_count": 100,
+  "prompt_version": "cls-v1.1.0",
+  "prefilter_version": "prefilter-v1",
+  "results": [
+    {
+      "config": "rule-v1",
+      "kind": "rule",
+      "use_prefilter": false,
+      "prompt_version": "tracker-v1",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 66,
+          "tn": 26,
+          "wrong_category": 0,
+          "precision": 1,
+          "recall": 0.1081,
+          "f1": 0.1951,
+          "accuracy": 0.34
+        },
+        "binary": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 66,
+          "tn": 26,
+          "precision": 1,
+          "recall": 0.1081,
+          "f1": 0.1951
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 5,
+            "fp": 0,
+            "fn": 28,
+            "precision": 1,
+            "recall": 0.1515,
+            "f1": 0.2631
+          },
+          "expense": {
+            "support": 20,
+            "tp": 3,
+            "fp": 0,
+            "fn": 17,
+            "precision": 1,
+            "recall": 0.15,
+            "f1": 0.2609
+          },
+          "todo": {
+            "support": 21,
+            "tp": 0,
+            "fp": 0,
+            "fn": 21,
+            "precision": null,
+            "recall": 0,
+            "f1": null
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 5,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 28
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 3,
+            "todo": 0,
+            "rejected": 17
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 21
+          },
+          "rejected": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 26
+          }
+        },
+        "prefilter": {
+          "rejected_count": 0,
+          "rejected_rate": 0,
+          "false_rejections": 0,
+          "llm_calls": 0,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 0,
+          "overall_p95": 0,
+          "overall_mean": 0,
+          "llm_p50": 0,
+          "llm_p95": 0
+        },
+        "cost": {
+          "total_usd": 0,
+          "per_1000_repos_usd": 0,
+          "monthly_at_100_per_day_usd": 0,
+          "monthly_at_200_per_day_usd": 0,
+          "monthly_at_500_per_day_usd": 0
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 0,
+            "auto_rejected_precision": null,
+            "human_review_count": 92,
+            "human_review_rate": 0.92,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 8,
+          "auto_verified_precision": 1,
+          "auto_verified_coverage": 0.1081,
+          "auto_rejected": 0,
+          "auto_rejected_precision": null,
+          "human_review_count": 92,
+          "human_review_rate": 0.92,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1465138663,
+            "full_name": "samm-dwich/Dante",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 177KB single-file HTML gamified habit tracker (My Little Cat World)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466763383,
+            "full_name": "cm7mpkny75-boop/Last",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone single-file HTML habit tracker (7.2MB index.html)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472614828,
+            "full_name": "Prateek7071/Habit-intel",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474057108,
+            "full_name": "Nigesh07/Smart_Habit_Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469375943,
+            "full_name": "JawaClone/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471471731,
+            "full_name": "cph1368/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (19 files, e.g. habit-tracker/.gitignore, habit-tracker/README.md, habit-tracker/eslint.config.js, habit-tracker/index.html)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473093577,
+            "full_name": "Zephyr2134/simple-habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (29 files, e.g. .gitignore, AGENTS.md, README.md, app/api/auth/[...path]/route.ts) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473498443,
+            "full_name": "kunalsharma5278/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 18KB single-file HTML personal habit tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472724537,
+            "full_name": "raiona108/my-express-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (24 files, e.g. .env.example, .gitignore, index.js, middleware/auth.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469928804,
+            "full_name": "nazardek16-create/daypoint",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone Ukrainian PWA habit tracker (DAYPOINT, 15.7KB index.html + manifest)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468161264,
+            "full_name": "dhanushr0324-create/DailyFlow-",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA routine and habit tracker (DailyFlow, 52.7KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464897031,
+            "full_name": "nbkurian11/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (4 files, e.g. .gitignore, LICENSE, README.md, main.cpp) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465473918,
+            "full_name": "abedisa239-ops/habitforge",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (10 files, e.g. README.md, background.webp, icons/.gitkeep, icons/icon-512.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466104903,
+            "full_name": "jiao1321-del/amity-life-quest",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (6 files, e.g. README.txt, icon.svg, index.html, manifest.webmanifest) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472572979,
+            "full_name": "quinterod0130-source/prime-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (9 files, e.g. README.md, app.js, icon-192.png, icon-512.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466008120,
+            "full_name": "CheleMoreno/dailytron",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (6 files, e.g. .devcontainer/devcontainer.json, .gitattributes, .gitignore, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470827017,
+            "full_name": "tyrod043-collab/Daily-desk",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 135KB single-file HTML offline habit and routine tracker (Daily Desk)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470584561,
+            "full_name": "FelixxApp/Felixx",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA nutrition and habit tracker (Felixx, 19.4KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467859284,
+            "full_name": "littlelegends917-eng/HabitFlow.",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (12 files, e.g. .github/workflows/build-apk.yml, README.md, app/build.gradle, app/src/main/AndroidManifest.xml) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466960500,
+            "full_name": "sevakolesnikfx/vice",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (8 files, e.g. data.js, icon-180.png, index.html, logic.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469943407,
+            "full_name": "StanleySins/hyena-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (3 files, e.g. README.md, index.html, onedrive.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465786815,
+            "full_name": "tanman2542/tanman2542.github.io",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (24 files, e.g. .github/workflows/materialize-icons.yml, .nojekyll, 404.html, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466361625,
+            "full_name": "Austine38/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal habit tracker (HabitDash, 154KB index.html + sw + webmanifest)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467767541,
+            "full_name": "webpioneer/atoms",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (19 files, e.g. .gitignore, .nojekyll, README.md, app.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472764642,
+            "full_name": "valnorena/shecodes-habit-tracker-challenge",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (2 files, e.g. README.md, index.html) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470361405,
+            "full_name": "HritikRastogii/activityual",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (100 files, e.g. .gitignore, README.md, activitual_architecture_diagram.png, backend/activity-service/Dockerfile) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467223482,
+            "full_name": "Arijit-2005/Expense-Tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. .gitignore, README.md, main.py) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473955219,
+            "full_name": "maujparast/Money",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Money, 95KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468630041,
+            "full_name": "LAXMI-PANDEY34/expense-tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (2 files, e.g. README.md, project1.py) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466813005,
+            "full_name": "HAWKSPIDER/Dhan-app",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Dhan, 41KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469810505,
+            "full_name": "locheticforjcc-boop/daily_expense_tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 35KB single-file HTML daily expense tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474724945,
+            "full_name": "arifbintoro1993/receh",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (53 files, e.g. .env.example, .gitignore, LICENSE, Makefile) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468064567,
+            "full_name": "gneha18119-oss/student-wallet-ai",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (18 files, e.g. README.md, analysis_options.yaml, codemagic.yaml, lib/.gitkeep) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467223581,
+            "full_name": "RupeshMahanta1994/Evenly",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (100 files, e.g. .env.example, .github/workflows/ci.yml, .gitignore, CLAUDE.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470032237,
+            "full_name": "Dee-Burger/Web-Development-Lab",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (4 files, e.g. README.md, index.html, script.js, style.css) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467570154,
+            "full_name": "asbily/expense-tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (48 files, e.g. .github/workflows/build-apk.yml, .gitignore, APK/Asbily-Expense-Tracker-v1.0.0-unsigned.apk, android/app/build.gradle.kts)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466812100,
+            "full_name": "shubhangi67/Claude-Project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (11 files, e.g. .gitignore, app.py, database/__init__.py, database/db.py)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473322629,
+            "full_name": "vidhusjack999-cmyk/PiggySweep",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. PiggySweep_MarketWatch_UI_Build3_TickerTheme.html, README.md, apple-touch-icon.png, icon-192.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467169095,
+            "full_name": "tenu3/ExpenseFlow",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. index.html, script.js, style.css)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471731234,
+            "full_name": "awaismahar383/Expense-Tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (2 files, e.g. Expense.py, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474709025,
+            "full_name": "sushanthpashikanti1-hash/expense-tracking01",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. README.md, e.c, e.exe, e.o) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474755262,
+            "full_name": "jishanpathan1708/SpendWise-",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. .github/workflows/static.yml, README.md, index.html, script.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471576942,
+            "full_name": "senjuadmin-coder/DAYMARK",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (42 files, e.g. .env.example, .gitignore, README.md, bun.lock) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469943653,
+            "full_name": "senjuadmin-coder/Todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (21 files, e.g. .env.example, .gitignore, index.html, metadata.json)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468548600,
+            "full_name": "ManojKumarK-creator/MERN-Stack-Todo-App",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (29 files, e.g. backend/.gitignore, backend/config/db.js, backend/middleware/auth.js, backend/models/Todo.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474384684,
+            "full_name": "imraanahmad297-ux/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .editorconfig, .env.example, .gitattributes, .gitignore) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465598578,
+            "full_name": "Makarov232/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (29 files, e.g. .gitattributes, .gitignore, TodoApp.Core/Properties/AssemblyInfo.cs, TodoApp.Core/TaskItem.cs)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473491830,
+            "full_name": "mrdhananjay8788/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (20 files, e.g. .gitignore, README.md, REPORT.md, TodoApp.jar) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467705773,
+            "full_name": "tw2minutt/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (54 files, e.g. .gitignore, backend/package-lock.json, backend/package.json, backend/src/app.ts)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466289255,
+            "full_name": "prasantamallick/todoApp-express",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Express + MongoDB todo application (4.8KB app.js CRUD backend)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465726244,
+            "full_name": "FatmaMohamed4/Java-TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (7 files, e.g. .vscode/settings.json, Main.class, Main.java, TaskManager.class)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468773719,
+            "full_name": "behmoustapha/TodoApp-c",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .gitattributes, .gitignore, build.gradle.kts, documentation/diagramme_E-R.puml)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472237713,
+            "full_name": "iOSMobileBrian/Todo-App",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Swift CLI todo application (8.3KB MyTool/main.swift with Codable Todo struct)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465889732,
+            "full_name": "kushagra0404/simple_todo_app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (24 files, e.g. .github/workflows/deploy.yml, .gitignore, README.md, index.html) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466185413,
+            "full_name": "Ahmadmapple/flutter-todo-app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Flutter todo application with lib/{main.dart, models, providers, screens, services, widgets} despite default README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472880459,
+            "full_name": "hwytuan/TodoApp-Clean-Architecture",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .env.example, .gitignore, AGENTS.md, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470234823,
+            "full_name": "YounesBenaggoun/TodoApp-FaizDev",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "React TypeScript todo application (App.tsx, list.tsx, Badge.tsx, MusicPlayer.tsx) despite default Vite README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471496092,
+            "full_name": "satyamranatc/TodoApp_In_Django",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (31 files, e.g. backend/TodoApp/__pycache__/urls.cpython-315.pyc, backend/TodoApp/__pycache__/views.cpython-315.pyc, backend/TodoApp/urls.py, backend/TodoApp/views.py)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469138545,
+            "full_name": "robertvt22/todoApp-claudeVersion",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone JS Vite todo app (10.8KB src/main.js with date and task handling)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471525815,
+            "full_name": "Eugenoo/odhaczone",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Expo React Native todo app (add-task-sheet.tsx, sortable-tasks.tsx, task-row.tsx, lists.tsx) despite default Expo README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467736373,
+            "full_name": "abhijithukr/todo-app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (3 files, e.g. README.md, index.html, styles.css) and README."
+          }
+        ]
+      }
+    },
+    {
+      "config": "prefilter+rule-v1",
+      "kind": "rule",
+      "use_prefilter": true,
+      "prompt_version": "tracker-v1",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 66,
+          "tn": 26,
+          "wrong_category": 0,
+          "precision": 1,
+          "recall": 0.1081,
+          "f1": 0.1951,
+          "accuracy": 0.34
+        },
+        "binary": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 66,
+          "tn": 26,
+          "precision": 1,
+          "recall": 0.1081,
+          "f1": 0.1951
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 5,
+            "fp": 0,
+            "fn": 28,
+            "precision": 1,
+            "recall": 0.1515,
+            "f1": 0.2631
+          },
+          "expense": {
+            "support": 20,
+            "tp": 3,
+            "fp": 0,
+            "fn": 17,
+            "precision": 1,
+            "recall": 0.15,
+            "f1": 0.2609
+          },
+          "todo": {
+            "support": 21,
+            "tp": 0,
+            "fp": 0,
+            "fn": 21,
+            "precision": null,
+            "recall": 0,
+            "f1": null
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 5,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 28
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 3,
+            "todo": 0,
+            "rejected": 17
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 21
+          },
+          "rejected": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 26
+          }
+        },
+        "prefilter": {
+          "rejected_count": 20,
+          "rejected_rate": 0.2,
+          "false_rejections": 1,
+          "llm_calls": 0,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 0,
+          "overall_p95": 0,
+          "overall_mean": 0,
+          "llm_p50": 0,
+          "llm_p95": 0
+        },
+        "cost": {
+          "total_usd": 0,
+          "per_1000_repos_usd": 0,
+          "monthly_at_100_per_day_usd": 0,
+          "monthly_at_200_per_day_usd": 0,
+          "monthly_at_500_per_day_usd": 0
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 8,
+            "auto_verified_precision": 1,
+            "auto_verified_coverage": 0.1081,
+            "auto_rejected": 20,
+            "auto_rejected_precision": 0.95,
+            "human_review_count": 72,
+            "human_review_rate": 0.72,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 8,
+          "auto_verified_precision": 1,
+          "auto_verified_coverage": 0.1081,
+          "auto_rejected": 20,
+          "auto_rejected_precision": 0.95,
+          "human_review_count": 72,
+          "human_review_rate": 0.72,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1465138663,
+            "full_name": "samm-dwich/Dante",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 177KB single-file HTML gamified habit tracker (My Little Cat World)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466763383,
+            "full_name": "cm7mpkny75-boop/Last",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone single-file HTML habit tracker (7.2MB index.html)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472614828,
+            "full_name": "Prateek7071/Habit-intel",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474057108,
+            "full_name": "Nigesh07/Smart_Habit_Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469375943,
+            "full_name": "JawaClone/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 1,
+            "stage": "prefilter",
+            "evidence": [
+              "Repository is unavailable (deleted, private, or blocked)."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471471731,
+            "full_name": "cph1368/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (19 files, e.g. habit-tracker/.gitignore, habit-tracker/README.md, habit-tracker/eslint.config.js, habit-tracker/index.html)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473093577,
+            "full_name": "Zephyr2134/simple-habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (29 files, e.g. .gitignore, AGENTS.md, README.md, app/api/auth/[...path]/route.ts) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473498443,
+            "full_name": "kunalsharma5278/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 18KB single-file HTML personal habit tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472724537,
+            "full_name": "raiona108/my-express-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (24 files, e.g. .env.example, .gitignore, index.js, middleware/auth.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469928804,
+            "full_name": "nazardek16-create/daypoint",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone Ukrainian PWA habit tracker (DAYPOINT, 15.7KB index.html + manifest)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468161264,
+            "full_name": "dhanushr0324-create/DailyFlow-",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA routine and habit tracker (DailyFlow, 52.7KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464897031,
+            "full_name": "nbkurian11/habit-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (4 files, e.g. .gitignore, LICENSE, README.md, main.cpp) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465473918,
+            "full_name": "abedisa239-ops/habitforge",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (10 files, e.g. README.md, background.webp, icons/.gitkeep, icons/icon-512.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466104903,
+            "full_name": "jiao1321-del/amity-life-quest",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (6 files, e.g. README.txt, icon.svg, index.html, manifest.webmanifest) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472572979,
+            "full_name": "quinterod0130-source/prime-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (9 files, e.g. README.md, app.js, icon-192.png, icon-512.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466008120,
+            "full_name": "CheleMoreno/dailytron",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (6 files, e.g. .devcontainer/devcontainer.json, .gitattributes, .gitignore, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470827017,
+            "full_name": "tyrod043-collab/Daily-desk",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 135KB single-file HTML offline habit and routine tracker (Daily Desk)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470584561,
+            "full_name": "FelixxApp/Felixx",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA nutrition and habit tracker (Felixx, 19.4KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467859284,
+            "full_name": "littlelegends917-eng/HabitFlow.",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (12 files, e.g. .github/workflows/build-apk.yml, README.md, app/build.gradle, app/src/main/AndroidManifest.xml) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466960500,
+            "full_name": "sevakolesnikfx/vice",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (8 files, e.g. data.js, icon-180.png, index.html, logic.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469943407,
+            "full_name": "StanleySins/hyena-tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (3 files, e.g. README.md, index.html, onedrive.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465786815,
+            "full_name": "tanman2542/tanman2542.github.io",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (24 files, e.g. .github/workflows/materialize-icons.yml, .nojekyll, 404.html, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466361625,
+            "full_name": "Austine38/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal habit tracker (HabitDash, 154KB index.html + sw + webmanifest)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467767541,
+            "full_name": "webpioneer/atoms",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (19 files, e.g. .gitignore, .nojekyll, README.md, app.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472764642,
+            "full_name": "valnorena/shecodes-habit-tracker-challenge",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (2 files, e.g. README.md, index.html) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470361405,
+            "full_name": "HritikRastogii/activityual",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone habit implementation verified from repository tree (100 files, e.g. .gitignore, README.md, activitual_architecture_diagram.png, backend/activity-service/Dockerfile) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467223482,
+            "full_name": "Arijit-2005/Expense-Tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. .gitignore, README.md, main.py) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473955219,
+            "full_name": "maujparast/Money",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Money, 95KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468630041,
+            "full_name": "LAXMI-PANDEY34/expense-tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (2 files, e.g. README.md, project1.py) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466813005,
+            "full_name": "HAWKSPIDER/Dhan-app",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Dhan, 41KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469810505,
+            "full_name": "locheticforjcc-boop/daily_expense_tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone 35KB single-file HTML daily expense tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474724945,
+            "full_name": "arifbintoro1993/receh",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (53 files, e.g. .env.example, .gitignore, LICENSE, Makefile) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468064567,
+            "full_name": "gneha18119-oss/student-wallet-ai",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (18 files, e.g. README.md, analysis_options.yaml, codemagic.yaml, lib/.gitkeep) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467223581,
+            "full_name": "RupeshMahanta1994/Evenly",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (100 files, e.g. .env.example, .github/workflows/ci.yml, .gitignore, CLAUDE.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470032237,
+            "full_name": "Dee-Burger/Web-Development-Lab",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (4 files, e.g. README.md, index.html, script.js, style.css) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467570154,
+            "full_name": "asbily/expense-tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (48 files, e.g. .github/workflows/build-apk.yml, .gitignore, APK/Asbily-Expense-Tracker-v1.0.0-unsigned.apk, android/app/build.gradle.kts)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466812100,
+            "full_name": "shubhangi67/Claude-Project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (11 files, e.g. .gitignore, app.py, database/__init__.py, database/db.py)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473322629,
+            "full_name": "vidhusjack999-cmyk/PiggySweep",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. PiggySweep_MarketWatch_UI_Build3_TickerTheme.html, README.md, apple-touch-icon.png, icon-192.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467169095,
+            "full_name": "tenu3/ExpenseFlow",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. index.html, script.js, style.css)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471731234,
+            "full_name": "awaismahar383/Expense-Tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (2 files, e.g. Expense.py, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474709025,
+            "full_name": "sushanthpashikanti1-hash/expense-tracking01",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. README.md, e.c, e.exe, e.o) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474755262,
+            "full_name": "jishanpathan1708/SpendWise-",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. .github/workflows/static.yml, README.md, index.html, script.js) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471576942,
+            "full_name": "senjuadmin-coder/DAYMARK",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (42 files, e.g. .env.example, .gitignore, README.md, bun.lock) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469943653,
+            "full_name": "senjuadmin-coder/Todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (21 files, e.g. .env.example, .gitignore, index.html, metadata.json)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468548600,
+            "full_name": "ManojKumarK-creator/MERN-Stack-Todo-App",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (29 files, e.g. backend/.gitignore, backend/config/db.js, backend/middleware/auth.js, backend/models/Todo.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474384684,
+            "full_name": "imraanahmad297-ux/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .editorconfig, .env.example, .gitattributes, .gitignore) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465598578,
+            "full_name": "Makarov232/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (29 files, e.g. .gitattributes, .gitignore, TodoApp.Core/Properties/AssemblyInfo.cs, TodoApp.Core/TaskItem.cs)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473491830,
+            "full_name": "mrdhananjay8788/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (20 files, e.g. .gitignore, README.md, REPORT.md, TodoApp.jar) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467705773,
+            "full_name": "tw2minutt/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (54 files, e.g. .gitignore, backend/package-lock.json, backend/package.json, backend/src/app.ts)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466289255,
+            "full_name": "prasantamallick/todoApp-express",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Express + MongoDB todo application (4.8KB app.js CRUD backend)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465726244,
+            "full_name": "FatmaMohamed4/Java-TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (7 files, e.g. .vscode/settings.json, Main.class, Main.java, TaskManager.class)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468773719,
+            "full_name": "behmoustapha/TodoApp-c",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .gitattributes, .gitignore, build.gradle.kts, documentation/diagramme_E-R.puml)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472237713,
+            "full_name": "iOSMobileBrian/Todo-App",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Swift CLI todo application (8.3KB MyTool/main.swift with Codable Todo struct)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1465889732,
+            "full_name": "kushagra0404/simple_todo_app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (24 files, e.g. .github/workflows/deploy.yml, .gitignore, README.md, index.html) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466185413,
+            "full_name": "Ahmadmapple/flutter-todo-app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Flutter todo application with lib/{main.dart, models, providers, screens, services, widgets} despite default README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1472880459,
+            "full_name": "hwytuan/TodoApp-Clean-Architecture",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (100 files, e.g. .env.example, .gitignore, AGENTS.md, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470234823,
+            "full_name": "YounesBenaggoun/TodoApp-FaizDev",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "React TypeScript todo application (App.tsx, list.tsx, Badge.tsx, MusicPlayer.tsx) despite default Vite README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471496092,
+            "full_name": "satyamranatc/TodoApp_In_Django",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (31 files, e.g. backend/TodoApp/__pycache__/urls.cpython-315.pyc, backend/TodoApp/__pycache__/views.cpython-315.pyc, backend/TodoApp/urls.py, backend/TodoApp/views.py)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469138545,
+            "full_name": "robertvt22/todoApp-claudeVersion",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone JS Vite todo app (10.8KB src/main.js with date and task handling)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471525815,
+            "full_name": "Eugenoo/odhaczone",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Expo React Native todo app (add-task-sheet.tsx, sortable-tasks.tsx, task-row.tsx, lists.tsx) despite default Expo README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467736373,
+            "full_name": "abhijithukr/todo-app",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0,
+            "stage": "rule",
+            "evidence": [
+              "Abstained (did not meet deterministic rule tracker-v1)"
+            ],
+            "review_reason": "Standalone todo implementation verified from repository tree (3 files, e.g. README.md, index.html, styles.css) and README."
+          }
+        ]
+      }
+    },
+    {
+      "config": "raw:openai:gpt-6-luna@low",
+      "kind": "llm",
+      "use_prefilter": false,
+      "prompt_version": "cls-v1.1.0",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 68,
+          "fp": 2,
+          "fn": 6,
+          "tn": 24,
+          "wrong_category": 0,
+          "precision": 0.9714,
+          "recall": 0.9189,
+          "f1": 0.9444,
+          "accuracy": 0.92
+        },
+        "binary": {
+          "tp": 68,
+          "fp": 2,
+          "fn": 6,
+          "tn": 24,
+          "precision": 0.9714,
+          "recall": 0.9189,
+          "f1": 0.9444
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 31,
+            "fp": 2,
+            "fn": 2,
+            "precision": 0.9394,
+            "recall": 0.9394,
+            "f1": 0.9394
+          },
+          "expense": {
+            "support": 20,
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9,
+            "f1": 0.9474
+          },
+          "todo": {
+            "support": 21,
+            "tp": 19,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9048,
+            "f1": 0.95
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 31,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 2
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 18,
+            "todo": 0,
+            "rejected": 2
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 19,
+            "rejected": 2
+          },
+          "rejected": {
+            "habit": 2,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 24
+          }
+        },
+        "prefilter": {
+          "rejected_count": 0,
+          "rejected_rate": 0,
+          "false_rejections": 0,
+          "llm_calls": 100,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 1988,
+          "overall_p95": 4950,
+          "overall_mean": 2430,
+          "llm_p50": 1988,
+          "llm_p95": 4950
+        },
+        "cost": {
+          "total_usd": 0.01457,
+          "per_1000_repos_usd": 0.1457,
+          "monthly_at_100_per_day_usd": 0.4371,
+          "monthly_at_200_per_day_usd": 0.8742,
+          "monthly_at_500_per_day_usd": 2.1855
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 70,
+            "auto_verified_precision": 0.9714,
+            "auto_verified_coverage": 0.9189,
+            "auto_rejected": 30,
+            "auto_rejected_precision": 0.8,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 70,
+            "auto_verified_precision": 0.9714,
+            "auto_verified_coverage": 0.9189,
+            "auto_rejected": 30,
+            "auto_rejected_precision": 0.8,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 54,
+            "auto_verified_precision": 0.9815,
+            "auto_verified_coverage": 0.7162,
+            "auto_rejected": 29,
+            "auto_rejected_precision": 0.8276,
+            "human_review_count": 17,
+            "human_review_rate": 0.17,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 52,
+            "auto_verified_precision": 0.9808,
+            "auto_verified_coverage": 0.6892,
+            "auto_rejected": 28,
+            "auto_rejected_precision": 0.8214,
+            "human_review_count": 20,
+            "human_review_rate": 0.2,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 50,
+            "auto_verified_precision": 0.98,
+            "auto_verified_coverage": 0.6622,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 25,
+            "human_review_rate": 0.25,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 47,
+            "auto_verified_precision": 0.9787,
+            "auto_verified_coverage": 0.6216,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 28,
+            "human_review_rate": 0.28,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 43,
+            "auto_verified_precision": 0.9767,
+            "auto_verified_coverage": 0.5676,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 32,
+            "human_review_rate": 0.32,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 33,
+            "auto_verified_precision": 0.9697,
+            "auto_verified_coverage": 0.4324,
+            "auto_rejected": 23,
+            "auto_rejected_precision": 0.9565,
+            "human_review_count": 44,
+            "human_review_rate": 0.44,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 70,
+          "auto_verified_precision": 0.9714,
+          "auto_verified_coverage": 0.9189,
+          "auto_rejected": 30,
+          "auto_rejected_precision": 0.8,
+          "human_review_count": 0,
+          "human_review_rate": 0,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "Repository size is 0 KB and files_count is 0.",
+              "No source files or README are present."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1474548309,
+            "full_name": "HugoPerron/rivalUp",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "README describes a gamified 1v1 habit competition with streaks, daily habit logging, and scoring.",
+              "Application source includes public/app.js, src/server.mjs, and src/scoring.mjs."
+            ],
+            "review_reason": "Not a standalone habit tracker, expense tracker, or todo/task application."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1472376964,
+            "full_name": "JesusPachdez/habit-tracker",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.64,
+            "stage": "llm",
+            "evidence": [
+              "Repository name and description identify it as a habit-tracker app.",
+              "The 48 KB repository includes src/App.tsx and src/main.tsx; the README is the default Vite template."
+            ],
+            "review_reason": "Repository is empty or contains no application source code."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html, style.css, and privacy/terms pages; no separate application logic or tracker-specific source files are listed.",
+              "The repository is only 7 KB, and the README is empty, so a working habit-tracking implementation is not established by the available files."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "The repository contains only index.html, index.css, and README.md and is 3 KB in size.",
+              "The README lists student details but provides no description or evidence of tracker functionality."
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467169095,
+            "full_name": "tenu3/ExpenseFlow",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "Only generic files are listed: index.html, script.js, and style.css; no tracker-specific source paths or README details are provided.",
+              "The repository is only 5 KB, so the file listing does not establish a complete expense-tracking implementation."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. index.html, script.js, style.css)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.91,
+            "stage": "llm",
+            "evidence": [
+              "Repository size is 0 KB, so no substantive app implementation is evident.",
+              "The only listed file is todo.py; no other source or app files are present."
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.66,
+            "stage": "llm",
+            "evidence": [
+              "The only application source shown is the generic `src/main/java/org/example/Main.java`; no todo-specific implementation is identifiable.",
+              "The README is empty, and the listed files provide no feature or UI evidence of a standalone todo app."
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          }
+        ]
+      }
+    },
+    {
+      "config": "openai:gpt-6-luna@none",
+      "kind": "llm",
+      "use_prefilter": true,
+      "prompt_version": "cls-v1.1.0",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 64,
+          "fp": 2,
+          "fn": 10,
+          "tn": 24,
+          "wrong_category": 0,
+          "precision": 0.9697,
+          "recall": 0.8649,
+          "f1": 0.9143,
+          "accuracy": 0.88
+        },
+        "binary": {
+          "tp": 64,
+          "fp": 2,
+          "fn": 10,
+          "tn": 24,
+          "precision": 0.9697,
+          "recall": 0.8649,
+          "f1": 0.9143
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 28,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.9333,
+            "recall": 0.8485,
+            "f1": 0.8889
+          },
+          "expense": {
+            "support": 20,
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9,
+            "f1": 0.9474
+          },
+          "todo": {
+            "support": 21,
+            "tp": 18,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1,
+            "recall": 0.8571,
+            "f1": 0.9231
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 28,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 5
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 18,
+            "todo": 0,
+            "rejected": 2
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 18,
+            "rejected": 3
+          },
+          "rejected": {
+            "habit": 2,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 24
+          }
+        },
+        "prefilter": {
+          "rejected_count": 20,
+          "rejected_rate": 0.2,
+          "false_rejections": 1,
+          "llm_calls": 80,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 1526,
+          "overall_p95": 2055,
+          "overall_mean": 1347,
+          "llm_p50": 1576,
+          "llm_p95": 2330
+        },
+        "cost": {
+          "total_usd": 0.01076,
+          "per_1000_repos_usd": 0.1076,
+          "monthly_at_100_per_day_usd": 0.3228,
+          "monthly_at_200_per_day_usd": 0.6456,
+          "monthly_at_500_per_day_usd": 1.614
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 66,
+            "auto_verified_precision": 0.9697,
+            "auto_verified_coverage": 0.8649,
+            "auto_rejected": 34,
+            "auto_rejected_precision": 0.7059,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 66,
+            "auto_verified_precision": 0.9697,
+            "auto_verified_coverage": 0.8649,
+            "auto_rejected": 34,
+            "auto_rejected_precision": 0.7059,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 53,
+            "auto_verified_precision": 0.9811,
+            "auto_verified_coverage": 0.7027,
+            "auto_rejected": 32,
+            "auto_rejected_precision": 0.75,
+            "human_review_count": 15,
+            "human_review_rate": 0.15,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 52,
+            "auto_verified_precision": 0.9808,
+            "auto_verified_coverage": 0.6892,
+            "auto_rejected": 31,
+            "auto_rejected_precision": 0.7742,
+            "human_review_count": 17,
+            "human_review_rate": 0.17,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 46,
+            "auto_verified_precision": 0.9783,
+            "auto_verified_coverage": 0.6081,
+            "auto_rejected": 31,
+            "auto_rejected_precision": 0.7742,
+            "human_review_count": 23,
+            "human_review_rate": 0.23,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 46,
+            "auto_verified_precision": 0.9783,
+            "auto_verified_coverage": 0.6081,
+            "auto_rejected": 31,
+            "auto_rejected_precision": 0.7742,
+            "human_review_count": 23,
+            "human_review_rate": 0.23,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 43,
+            "auto_verified_precision": 0.9767,
+            "auto_verified_coverage": 0.5676,
+            "auto_rejected": 29,
+            "auto_rejected_precision": 0.8276,
+            "human_review_count": 28,
+            "human_review_rate": 0.28,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 34,
+            "auto_verified_precision": 0.9706,
+            "auto_verified_coverage": 0.4459,
+            "auto_rejected": 26,
+            "auto_rejected_precision": 0.8846,
+            "human_review_count": 40,
+            "human_review_rate": 0.4,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 66,
+          "auto_verified_precision": 0.9697,
+          "auto_verified_coverage": 0.8649,
+          "auto_rejected": 34,
+          "auto_rejected_precision": 0.7059,
+          "human_review_count": 0,
+          "human_review_rate": 0,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 1,
+            "stage": "prefilter",
+            "evidence": [
+              "Repository is unavailable (deleted, private, or blocked)."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1474548309,
+            "full_name": "HugoPerron/rivalUp",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "README describes a mobile-first habit competition app with streaks, daily habit logging, and scoring.",
+              "Implementation includes public/app.js, src/server.mjs, src/scoring.mjs, and a PWA manifest."
+            ],
+            "review_reason": "Not a standalone habit tracker, expense tracker, or todo/task application."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1472376964,
+            "full_name": "JesusPachdez/habit-tracker",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.64,
+            "stage": "llm",
+            "evidence": [
+              "Repository name and description identify it as a habit-tracker app.",
+              "The project has a React entrypoint at src/App.tsx and is 48 KB, but the README is the untouched Vite template."
+            ],
+            "review_reason": "Repository is empty or contains no application source code."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.91,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html, style.css, and static privacy/terms pages; no application logic or tracker-specific source files are evident.",
+              "The repository is only 7 KB and has no README or other files to establish a working habit tracker."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473498443,
+            "full_name": "kunalsharma5278/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.88,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html and icon.svg, with no supporting application source files.",
+              "The repository is only 7 KB and has no README or other evidence that index.html implements a working habit tracker."
+            ],
+            "review_reason": "Standalone 18KB single-file HTML personal habit tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469928804,
+            "full_name": "nazardek16-create/daypoint",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.68,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html, README.md, and manifest.json; no application source files beyond the HTML entrypoint are identified.",
+              "The README describes a personal habit tracker, but the sparse file list does not establish that the HTML contains a working implementation."
+            ],
+            "review_reason": "Standalone Ukrainian PWA habit tracker (DAYPOINT, 15.7KB index.html + manifest)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470584561,
+            "full_name": "FelixxApp/Felixx",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.68,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only a PWA shell (`index.html`, `sw.js`, and `manifest.json`) plus README and icons; no tracker implementation source is evident.",
+              "The README describes a nutrition and habit tracker but provides no implementation details."
+            ],
+            "review_reason": "Standalone PWA nutrition and habit tracker (Felixx, 19.4KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.96,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html, index.css, and README.md; no application logic or other source files are listed.",
+              "The README contains student identification details but no description or evidence of expense-tracking functionality."
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473322629,
+            "full_name": "vidhusjack999-cmyk/PiggySweep",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "README describes a personal-finance PWA, but the listed files contain no app source or entry point; the only HTML file is named `PiggySweep_MarketWatch_UI_Build3_TickerTheme.html`.",
+              "README references `index.html`, `www/`, and `android/`, but none of those implementation files appear in the repository file list."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. PiggySweep_MarketWatch_UI_Build3_TickerTheme.html, README.md, apple-touch-icon.png, icon-192.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.72,
+            "stage": "llm",
+            "evidence": [
+              "Repository size is 0 KB despite listing todo.py.",
+              "No README or other files provide evidence of a working implementation."
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.88,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains a Java entry point at `src/main/java/org/example/Main.java`, but no todo-specific source paths or feature evidence.",
+              "The README is empty, and the available metadata does not establish that this is a standalone todo app."
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466289255,
+            "full_name": "prasantamallick/todoApp-express",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.91,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains `todoApp.zip` but no readable todo application source files beyond `app.js`.",
+              "No README or other files establish that `app.js` implements a standalone todo app; the ZIP contents are not available for inspection."
+            ],
+            "review_reason": "Express + MongoDB todo application (4.8KB app.js CRUD backend)."
+          }
+        ]
+      }
+    },
+    {
+      "config": "openai:gpt-6-luna@low",
+      "kind": "llm",
+      "use_prefilter": true,
+      "prompt_version": "cls-v1.1.0",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 68,
+          "fp": 2,
+          "fn": 6,
+          "tn": 24,
+          "wrong_category": 0,
+          "precision": 0.9714,
+          "recall": 0.9189,
+          "f1": 0.9444,
+          "accuracy": 0.92
+        },
+        "binary": {
+          "tp": 68,
+          "fp": 2,
+          "fn": 6,
+          "tn": 24,
+          "precision": 0.9714,
+          "recall": 0.9189,
+          "f1": 0.9444
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 31,
+            "fp": 2,
+            "fn": 2,
+            "precision": 0.9394,
+            "recall": 0.9394,
+            "f1": 0.9394
+          },
+          "expense": {
+            "support": 20,
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9,
+            "f1": 0.9474
+          },
+          "todo": {
+            "support": 21,
+            "tp": 19,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9048,
+            "f1": 0.95
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 31,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 2
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 18,
+            "todo": 0,
+            "rejected": 2
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 19,
+            "rejected": 2
+          },
+          "rejected": {
+            "habit": 2,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 24
+          }
+        },
+        "prefilter": {
+          "rejected_count": 20,
+          "rejected_rate": 0.2,
+          "false_rejections": 1,
+          "llm_calls": 80,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 1955,
+          "overall_p95": 4950,
+          "overall_mean": 2103,
+          "llm_p50": 2157,
+          "llm_p95": 5106
+        },
+        "cost": {
+          "total_usd": 0.012967,
+          "per_1000_repos_usd": 0.1297,
+          "monthly_at_100_per_day_usd": 0.3891,
+          "monthly_at_200_per_day_usd": 0.7782,
+          "monthly_at_500_per_day_usd": 1.9455
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 70,
+            "auto_verified_precision": 0.9714,
+            "auto_verified_coverage": 0.9189,
+            "auto_rejected": 30,
+            "auto_rejected_precision": 0.8,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 70,
+            "auto_verified_precision": 0.9714,
+            "auto_verified_coverage": 0.9189,
+            "auto_rejected": 30,
+            "auto_rejected_precision": 0.8,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 54,
+            "auto_verified_precision": 0.9815,
+            "auto_verified_coverage": 0.7162,
+            "auto_rejected": 29,
+            "auto_rejected_precision": 0.8276,
+            "human_review_count": 17,
+            "human_review_rate": 0.17,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 52,
+            "auto_verified_precision": 0.9808,
+            "auto_verified_coverage": 0.6892,
+            "auto_rejected": 28,
+            "auto_rejected_precision": 0.8214,
+            "human_review_count": 20,
+            "human_review_rate": 0.2,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 50,
+            "auto_verified_precision": 0.98,
+            "auto_verified_coverage": 0.6622,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 25,
+            "human_review_rate": 0.25,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 47,
+            "auto_verified_precision": 0.9787,
+            "auto_verified_coverage": 0.6216,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 28,
+            "human_review_rate": 0.28,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 43,
+            "auto_verified_precision": 0.9767,
+            "auto_verified_coverage": 0.5676,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 32,
+            "human_review_rate": 0.32,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 33,
+            "auto_verified_precision": 0.9697,
+            "auto_verified_coverage": 0.4324,
+            "auto_rejected": 23,
+            "auto_rejected_precision": 0.9565,
+            "human_review_count": 44,
+            "human_review_rate": 0.44,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 70,
+          "auto_verified_precision": 0.9714,
+          "auto_verified_coverage": 0.9189,
+          "auto_rejected": 30,
+          "auto_rejected_precision": 0.8,
+          "human_review_count": 0,
+          "human_review_rate": 0,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 1,
+            "stage": "prefilter",
+            "evidence": [
+              "Repository is unavailable (deleted, private, or blocked)."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1474548309,
+            "full_name": "HugoPerron/rivalUp",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "README describes a gamified 1v1 habit competition with streaks, daily habit logging, and scoring.",
+              "Application source includes public/app.js, src/server.mjs, and src/scoring.mjs."
+            ],
+            "review_reason": "Not a standalone habit tracker, expense tracker, or todo/task application."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1472376964,
+            "full_name": "JesusPachdez/habit-tracker",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.64,
+            "stage": "llm",
+            "evidence": [
+              "Repository name and description identify it as a habit-tracker app.",
+              "The 48 KB repository includes src/App.tsx and src/main.tsx; the README is the default Vite template."
+            ],
+            "review_reason": "Repository is empty or contains no application source code."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "The file list contains only index.html, style.css, and privacy/terms pages; no separate application logic or tracker-specific source files are listed.",
+              "The repository is only 7 KB, and the README is empty, so a working habit-tracking implementation is not established by the available files."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "The repository contains only index.html, index.css, and README.md and is 3 KB in size.",
+              "The README lists student details but provides no description or evidence of tracker functionality."
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1467169095,
+            "full_name": "tenu3/ExpenseFlow",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "Only generic files are listed: index.html, script.js, and style.css; no tracker-specific source paths or README details are provided.",
+              "The repository is only 5 KB, so the file listing does not establish a complete expense-tracking implementation."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (3 files, e.g. index.html, script.js, style.css)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.91,
+            "stage": "llm",
+            "evidence": [
+              "Repository size is 0 KB, so no substantive app implementation is evident.",
+              "The only listed file is todo.py; no other source or app files are present."
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.66,
+            "stage": "llm",
+            "evidence": [
+              "The only application source shown is the generic `src/main/java/org/example/Main.java`; no todo-specific implementation is identifiable.",
+              "The README is empty, and the listed files provide no feature or UI evidence of a standalone todo app."
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          }
+        ]
+      }
+    },
+    {
+      "config": "openai:gpt-5.4-nano@low",
+      "kind": "llm",
+      "use_prefilter": true,
+      "prompt_version": "cls-v1.1.0",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 57,
+          "fp": 2,
+          "fn": 17,
+          "tn": 24,
+          "wrong_category": 0,
+          "precision": 0.9661,
+          "recall": 0.7703,
+          "f1": 0.8572,
+          "accuracy": 0.81
+        },
+        "binary": {
+          "tp": 57,
+          "fp": 2,
+          "fn": 17,
+          "tn": 24,
+          "precision": 0.9661,
+          "recall": 0.7703,
+          "f1": 0.8572
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 25,
+            "fp": 1,
+            "fn": 8,
+            "precision": 0.9615,
+            "recall": 0.7576,
+            "f1": 0.8475
+          },
+          "expense": {
+            "support": 20,
+            "tp": 13,
+            "fp": 1,
+            "fn": 7,
+            "precision": 0.9286,
+            "recall": 0.65,
+            "f1": 0.7647
+          },
+          "todo": {
+            "support": 21,
+            "tp": 19,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.9048,
+            "f1": 0.95
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 25,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 8
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 13,
+            "todo": 0,
+            "rejected": 7
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 19,
+            "rejected": 2
+          },
+          "rejected": {
+            "habit": 1,
+            "expense": 1,
+            "todo": 0,
+            "rejected": 24
+          }
+        },
+        "prefilter": {
+          "rejected_count": 20,
+          "rejected_rate": 0.2,
+          "false_rejections": 1,
+          "llm_calls": 80,
+          "escalated_count": 0
+        },
+        "latency_ms": {
+          "overall_p50": 1757,
+          "overall_p95": 3564,
+          "overall_mean": 1582,
+          "llm_p50": 1863,
+          "llm_p95": 3720
+        },
+        "cost": {
+          "total_usd": 0.043579,
+          "per_1000_repos_usd": 0.4358,
+          "monthly_at_100_per_day_usd": 1.3074,
+          "monthly_at_200_per_day_usd": 2.6148,
+          "monthly_at_500_per_day_usd": 6.537
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 59,
+            "auto_verified_precision": 0.9661,
+            "auto_verified_coverage": 0.7703,
+            "auto_rejected": 33,
+            "auto_rejected_precision": 0.697,
+            "human_review_count": 8,
+            "human_review_rate": 0.08,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 59,
+            "auto_verified_precision": 0.9661,
+            "auto_verified_coverage": 0.7703,
+            "auto_rejected": 33,
+            "auto_rejected_precision": 0.697,
+            "human_review_count": 8,
+            "human_review_rate": 0.08,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 53,
+            "auto_verified_precision": 0.9623,
+            "auto_verified_coverage": 0.6892,
+            "auto_rejected": 32,
+            "auto_rejected_precision": 0.7188,
+            "human_review_count": 15,
+            "human_review_rate": 0.15,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 49,
+            "auto_verified_precision": 0.9592,
+            "auto_verified_coverage": 0.6351,
+            "auto_rejected": 32,
+            "auto_rejected_precision": 0.7188,
+            "human_review_count": 19,
+            "human_review_rate": 0.19,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 46,
+            "auto_verified_precision": 0.9565,
+            "auto_verified_coverage": 0.5946,
+            "auto_rejected": 28,
+            "auto_rejected_precision": 0.7857,
+            "human_review_count": 26,
+            "human_review_rate": 0.26,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 45,
+            "auto_verified_precision": 0.9556,
+            "auto_verified_coverage": 0.5811,
+            "auto_rejected": 28,
+            "auto_rejected_precision": 0.7857,
+            "human_review_count": 27,
+            "human_review_rate": 0.27,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 34,
+            "auto_verified_precision": 0.9412,
+            "auto_verified_coverage": 0.4324,
+            "auto_rejected": 27,
+            "auto_rejected_precision": 0.8148,
+            "human_review_count": 39,
+            "human_review_rate": 0.39,
+            "meets_95_gate": false
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 12,
+            "auto_verified_precision": 0.9167,
+            "auto_verified_coverage": 0.1486,
+            "auto_rejected": 24,
+            "auto_rejected_precision": 0.9167,
+            "human_review_count": 64,
+            "human_review_rate": 0.64,
+            "meets_95_gate": false
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 59,
+          "auto_verified_precision": 0.9661,
+          "auto_verified_coverage": 0.7703,
+          "auto_rejected": 33,
+          "auto_rejected_precision": 0.697,
+          "human_review_count": 8,
+          "human_review_rate": 0.08,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1465138663,
+            "full_name": "samm-dwich/Dante",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.18,
+            "stage": "llm",
+            "evidence": [
+              "Only 1 file present: index.html; no other source files listed.",
+              "No README excerpt/content provided (readme_excerpt is empty), so app functionality can’t be confirmed."
+            ],
+            "review_reason": "Standalone 177KB single-file HTML gamified habit tracker (My Little Cat World)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466763383,
+            "full_name": "cm7mpkny75-boop/Last",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.2,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only one file: index.html.",
+              "Description says “Habit tracker”, but no README/content details or additional source files are provided to confirm a working standalone implementation."
+            ],
+            "review_reason": "Standalone single-file HTML habit tracker (7.2MB index.html)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 1,
+            "stage": "prefilter",
+            "evidence": [
+              "Repository is unavailable (deleted, private, or blocked)."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1474548309,
+            "full_name": "HugoPerron/rivalUp",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.95,
+            "stage": "llm",
+            "evidence": [
+              "README.md describes a gamified habit competition with streaks, hold-to-log, scoring, chests and lineup seasons.",
+              "Web app source files exist: public/index.html and public/app.js plus backend code in src/server.mjs and src/scoring.mjs."
+            ],
+            "review_reason": "Not a standalone habit tracker, expense tracker, or todo/task application."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471653017,
+            "full_name": "weboraweb7-hub/Habit",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.93,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only index.html, privacy-policy.html, terms.html, and style.css (4 files total; no app logic/source).",
+              "Size is small (7 KB) and there is no evidence of habit-tracking functionality beyond static pages."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473498443,
+            "full_name": "kunalsharma5278/Habit-Tracker",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.42,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only 2 files: index.html and icon.svg (no source code directory or additional assets).",
+              "Repository size is very small (7 KB) and README excerpt is empty, so a real standalone habit tracker implementation is not verifiable from provided data."
+            ],
+            "review_reason": "Standalone 18KB single-file HTML personal habit tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1468161264,
+            "full_name": "dhanushr0324-create/DailyFlow-",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only 5 files: index.html, sw.js, manifest.json, and icons; no additional source code directory/files.",
+              "Description says \"Productivity and habit tracker\" but there’s no further evidence of an actual habit-tracking implementation in the provided file list."
+            ],
+            "review_reason": "Standalone PWA routine and habit tracker (DailyFlow, 52.7KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470827017,
+            "full_name": "tyrod043-collab/Daily-desk",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.2,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only 1 file: index.html (no other source files to verify a standalone habit-tracker implementation).",
+              "README excerpt is empty, providing no confirmation of functional habit-tracking features."
+            ],
+            "review_reason": "Standalone 135KB single-file HTML offline habit and routine tracker (Daily Desk)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1470584561,
+            "full_name": "FelixxApp/Felixx",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 0.22,
+            "stage": "llm",
+            "evidence": [
+              "Only 6 files are listed (index.html, sw.js, manifest.json, icons, README).",
+              "Repo evidence is limited to name/description; no confirmed tracker logic paths beyond a generic PWA shell (index.html + SW)."
+            ],
+            "review_reason": "Standalone PWA nutrition and habit tracker (Felixx, 19.4KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473955219,
+            "full_name": "maujparast/Money",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.62,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only index.html, sw.js, manifest.json, README.md, icon.png (6 files total) and no other source code listed.",
+              "Only description/README excerpt indicates “Expense tracker”, but no concrete expense-logic files are identifiable from the provided file list."
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Money, 95KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1473580157,
+            "full_name": "Jedges14/ledgerly",
+            "ground_truth": "rejected",
+            "predicted": "expense",
+            "confidence": 0.93,
+            "stage": "llm",
+            "evidence": [
+              "Backend contains dedicated expense domain code: backend/src/main/java/com/ledgerly/expense/Expense*.java (entity/controller/service/repository).",
+              "README features explicitly include expenses CRUD and filtering, plus receipt scanning to pre-fill an expense form."
+            ],
+            "review_reason": "Invoicing platform for freelancers and small businesses (clients, invoices, receipt extraction), not primarily a personal expense tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1466813005,
+            "full_name": "HAWKSPIDER/Dhan-app",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.9,
+            "stage": "llm",
+            "evidence": [
+              "Only 7 files listed: index.html, sw.js, manifest.json and icons; no app source code or data model files are shown.",
+              "No README content or code paths indicating a functioning expense tracker beyond the repo description."
+            ],
+            "review_reason": "Standalone PWA personal expense tracker (Dhan, 41KB index.html + manifest + sw.js)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469810505,
+            "full_name": "locheticforjcc-boop/daily_expense_tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.93,
+            "stage": "llm",
+            "evidence": [
+              "Repo содержит всего 1 файл: daily_expense_tracker (1).html",
+              "Нет README-данных и не предоставлено содержимое файла для подтверждения, что это реально работающий трекер (а не заглушка/одностраничная статика)"
+            ],
+            "review_reason": "Standalone 35KB single-file HTML daily expense tracker."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1469978444,
+            "full_name": "saadmidda007-design/Web-development-lab-project",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "Repo has only 3 files (index.html, index.css, README.md) and very small size (~3 KB).",
+              "No source code details beyond a README excerpt are provided to confirm a real expense-tracker implementation."
+            ],
+            "review_reason": "Standalone student Expense Tracker HTML/CSS lab project."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473322629,
+            "full_name": "vidhusjack999-cmyk/PiggySweep",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.78,
+            "stage": "llm",
+            "evidence": [
+              "Repo lists only 5 files and none are a clear expense-treacker entrypoint like index.html (only PiggySweep_MarketWatch_UI_Build3_TickerTheme.html is present).",
+              "README describes a larger PWA/Capacitor project structure (index.html, www/, sw.js, android/), but those files/paths are not included in the provided file list."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. PiggySweep_MarketWatch_UI_Build3_TickerTheme.html, README.md, apple-touch-icon.png, icon-192.png) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1471731234,
+            "full_name": "awaismahar383/Expense-Tracker",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.1,
+            "stage": "llm",
+            "evidence": [
+              "Repo size is 3 KB with only 2 files: Expense.py and README.md.",
+              "Insufficient file details provided to confirm Expense.py is a complete standalone expense-tracking app (vs. stub)."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (2 files, e.g. Expense.py, README.md) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1474709025,
+            "full_name": "sushanthpashikanti1-hash/expense-tracking01",
+            "ground_truth": "expense",
+            "predicted": "rejected",
+            "confidence": 0.95,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only e.c, e.exe, e.o, and expenses.txt; no visible tracker source implementation files beyond an unclear e.c artifact.",
+              "README is minimal (“expense tracking 01”) without any demonstrated app structure or run code entrypoints."
+            ],
+            "review_reason": "Standalone expense implementation verified from repository tree (5 files, e.g. README.md, e.c, e.exe, e.o) and README."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.05,
+            "stage": "llm",
+            "evidence": [
+              "Repo size_kb is 0 and files_count is 1.",
+              "Only one file listed (todo.py) with no readable content/metadata provided, so no standalone implementation can be verified."
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1464984887,
+            "full_name": "steffanxx/TodoApp",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.88,
+            "stage": "llm",
+            "evidence": [
+              "Repo contains only src/main/java/org/example/Main.java and src/test/java/MainTest.java with no visible todo-specific code/assets in provided file list.",
+              "No README excerpt or other file paths indicate an actual to-do/task tracker implementation (only a Gradle Java scaffold shown)."
+            ],
+            "review_reason": "Java Gradle todo implementation (Main.java task manager with MainTest.java)."
+          }
+        ]
+      }
+    },
+    {
+      "config": "cascade:openai:gpt-6-luna@low->openai:gpt-6.1-terra@low",
+      "kind": "llm",
+      "use_prefilter": true,
+      "prompt_version": "cls-v1.1.0",
+      "metrics": {
+        "evaluated": 100,
+        "strict": {
+          "tp": 72,
+          "fp": 3,
+          "fn": 2,
+          "tn": 23,
+          "wrong_category": 0,
+          "precision": 0.96,
+          "recall": 0.973,
+          "f1": 0.9665,
+          "accuracy": 0.95
+        },
+        "binary": {
+          "tp": 72,
+          "fp": 3,
+          "fn": 2,
+          "tn": 23,
+          "precision": 0.96,
+          "recall": 0.973,
+          "f1": 0.9665
+        },
+        "per_category": {
+          "habit": {
+            "support": 33,
+            "tp": 32,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.9143,
+            "recall": 0.9697,
+            "f1": 0.9412
+          },
+          "expense": {
+            "support": 20,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "todo": {
+            "support": 21,
+            "tp": 20,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.9524,
+            "f1": 0.9756
+          }
+        },
+        "confusion_matrix": {
+          "habit": {
+            "habit": 32,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 1
+          },
+          "expense": {
+            "habit": 0,
+            "expense": 20,
+            "todo": 0,
+            "rejected": 0
+          },
+          "todo": {
+            "habit": 0,
+            "expense": 0,
+            "todo": 20,
+            "rejected": 1
+          },
+          "rejected": {
+            "habit": 3,
+            "expense": 0,
+            "todo": 0,
+            "rejected": 23
+          }
+        },
+        "prefilter": {
+          "rejected_count": 20,
+          "rejected_rate": 0.2,
+          "false_rejections": 1,
+          "llm_calls": 80,
+          "escalated_count": 28
+        },
+        "latency_ms": {
+          "overall_p50": 1993,
+          "overall_p95": 8667,
+          "overall_mean": 3234,
+          "llm_p50": 2441,
+          "llm_p95": 8888
+        },
+        "cost": {
+          "total_usd": 0.047863,
+          "per_1000_repos_usd": 0.4786,
+          "monthly_at_100_per_day_usd": 1.4358,
+          "monthly_at_200_per_day_usd": 2.8716,
+          "monthly_at_500_per_day_usd": 7.179
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.5,
+            "auto_verified": 75,
+            "auto_verified_precision": 0.96,
+            "auto_verified_coverage": 0.973,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.6,
+            "auto_verified": 75,
+            "auto_verified_precision": 0.96,
+            "auto_verified_coverage": 0.973,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 0,
+            "human_review_rate": 0,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.7,
+            "auto_verified": 66,
+            "auto_verified_precision": 0.9848,
+            "auto_verified_coverage": 0.8784,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 9,
+            "human_review_rate": 0.09,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.75,
+            "auto_verified": 64,
+            "auto_verified_precision": 0.9844,
+            "auto_verified_coverage": 0.8514,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 11,
+            "human_review_rate": 0.11,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.8,
+            "auto_verified": 53,
+            "auto_verified_precision": 0.9811,
+            "auto_verified_coverage": 0.7027,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 22,
+            "human_review_rate": 0.22,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.85,
+            "auto_verified": 50,
+            "auto_verified_precision": 0.98,
+            "auto_verified_coverage": 0.6622,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 25,
+            "human_review_rate": 0.25,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.9,
+            "auto_verified": 43,
+            "auto_verified_precision": 0.9767,
+            "auto_verified_coverage": 0.5676,
+            "auto_rejected": 25,
+            "auto_rejected_precision": 0.92,
+            "human_review_count": 32,
+            "human_review_rate": 0.32,
+            "meets_95_gate": true
+          },
+          {
+            "threshold": 0.95,
+            "auto_verified": 33,
+            "auto_verified_precision": 0.9697,
+            "auto_verified_coverage": 0.4324,
+            "auto_rejected": 23,
+            "auto_rejected_precision": 0.9565,
+            "human_review_count": 44,
+            "human_review_rate": 0.44,
+            "meets_95_gate": true
+          }
+        ],
+        "recommended_threshold": {
+          "threshold": 0.5,
+          "auto_verified": 75,
+          "auto_verified_precision": 0.96,
+          "auto_verified_coverage": 0.973,
+          "auto_rejected": 25,
+          "auto_rejected_precision": 0.92,
+          "human_review_count": 0,
+          "human_review_rate": 0,
+          "meets_95_gate": true
+        },
+        "errors": [
+          {
+            "type": "false_negative",
+            "github_id": 1474805855,
+            "full_name": "theodev22/habit-tracker-app",
+            "ground_truth": "habit",
+            "predicted": "rejected",
+            "confidence": 1,
+            "stage": "prefilter",
+            "evidence": [
+              "Repository is unavailable (deleted, private, or blocked)."
+            ],
+            "review_reason": "Standalone habit application verified from README and source files."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1474548309,
+            "full_name": "HugoPerron/rivalUp",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.99,
+            "stage": "llm",
+            "evidence": [
+              "README describes a gamified 1v1 habit competition with streaks, daily habit logging, and scoring.",
+              "Application source includes public/app.js, src/server.mjs, and src/scoring.mjs."
+            ],
+            "review_reason": "Not a standalone habit tracker, expense tracker, or todo/task application."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1472376964,
+            "full_name": "JesusPachdez/habit-tracker",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.65,
+            "stage": "llm_cascade",
+            "evidence": [
+              "Repository name and description identify a habit tracker.",
+              "React entrypoint src/App.tsx is present; README contains the default Vite template."
+            ],
+            "review_reason": "Repository is empty or contains no application source code."
+          },
+          {
+            "type": "false_positive",
+            "github_id": 1471640338,
+            "full_name": "weboraweb7-hub/habit-verse",
+            "ground_truth": "rejected",
+            "predicted": "habit",
+            "confidence": 0.65,
+            "stage": "llm_cascade",
+            "evidence": [
+              "Repository description identifies it as a habit tracker.",
+              "Files include index.html and style.css; no README describes functionality."
+            ],
+            "review_reason": "Static legal and privacy policy website (HabitVerse Legal), not a habit tracker application."
+          },
+          {
+            "type": "false_negative",
+            "github_id": 1473602633,
+            "full_name": "AnishaRana05/todo",
+            "ground_truth": "todo",
+            "predicted": "rejected",
+            "confidence": 0.91,
+            "stage": "llm",
+            "evidence": [
+              "Repository size is 0 KB, so no substantive app implementation is evident.",
+              "The only listed file is todo.py; no other source or app files are present."
+            ],
+            "review_reason": "Interactive Python CLI todo application (todo.py with add/view/complete/delete menu)."
+          }
+        ]
+      }
+    }
+  ]
+}
